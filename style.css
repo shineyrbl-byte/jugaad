@@ -1,0 +1,12 @@
+:root { --bg:#e9eef6; --ink:#1d2f5e; --btn:#1d2f5e; --btnink:#fff; --field:#fff; --line:#1d2f5e; --hot:#e0482f; --bad:#a3241a; --head:Sriracha,cursive; --body:Mukta,sans-serif; --w:1060px; --r:9px; }
+* { box-sizing:border-box; margin:0; } [hidden] { display:none !important; }
+body { min-height:100dvh; background:var(--bg); color:var(--ink); font:400 18px/1.45 var(--body); -webkit-tap-highlight-color:transparent; }
+main { max-width:var(--w,680px); margin:auto; padding:22px 18px 60px; display:grid; gap:20px; }
+h1,h2,h3 { font-family:var(--head); line-height:1.08; text-wrap:balance; } h1 { font-size:clamp(38px,9vw,64px); } h2 { font-size:27px; }
+button,input,select,textarea { font:inherit; color:inherit; } button { cursor:pointer; border:0; padding:13px 18px; background:var(--btn); color:var(--btnink); font-weight:600; border-radius:var(--r,0); touch-action:manipulation; } button:hover:not(:disabled) { filter:brightness(1.07); } button:active:not(:disabled) { transform:translateY(2px); } button:disabled { opacity:.5; cursor:default; }
+.plain { background:none; color:inherit; text-decoration:underline; padding:8px 0; font-weight:400; }
+input,select,textarea { width:100%; padding:12px 13px; background:var(--field); border:2px solid var(--line); border-radius:var(--r,0); font-size:17px; } label { display:grid; gap:5px; font-size:16px; } form { display:grid; gap:14px; }
+:focus-visible { outline:3px solid var(--hot); outline-offset:2px; } .err { color:var(--bad); min-height:1.4em; } .row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; } canvas { display:block; width:100%; } ul { list-style:none; padding:0; }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+
+h1 { font-weight:400; } main { padding-top:12px; gap:12px; } #cv { width:min(100%,calc((100dvh - 262px)*1.37)); min-width:min(100%,340px); justify-self:center; aspect-ratio:1000/730; touch-action:none; background:#fff; border:3px solid var(--ink); border-radius:9px; user-select:none; -webkit-user-select:none; } #levels { display:flex; flex-wrap:wrap; gap:8px; } #levels button { width:46px; padding:8px 0; background:#fff; color:var(--ink); border:2px solid var(--ink); } #levels .done { background:#bfe6c4; } #levels [aria-current=true] { background:var(--ink); color:#fff; } #say { font-size:21px; min-height:31px; }
